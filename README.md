@@ -31,13 +31,13 @@
 
 <div align="center">
 
-| 1. الرئيسية (الملفات الأخيرة) | 2. متصفح المستندات والفلترة | 3. واجهة القارئ الرأسي | 4. الوضع الليلي (Dark Mode) |
+| 1. شاشة البداية الذكية | 2. الشاشة الرئيسية | 3. دراور قائمة الانتظار | 4. أدوات القارئ المتقدمة |
 |:---:|:---:|:---:|:---:|
-| <img src="assets/screenshots/01_home_recent.png" width="210" alt="Home Screen"/> | <img src="assets/screenshots/02_files_explorer.png" width="210" alt="Files Explorer"/> | <img src="assets/screenshots/03_reader_view.png" width="210" alt="Reader View"/> | <img src="assets/screenshots/04_dark_mode.png" width="210" alt="Dark Mode"/> |
+| <img src="screenshots/01_splash_screen.jpg" width="210" alt="Splash Screen"/> | <img src="screenshots/02_home_screen.jpg" width="210" alt="Home Screen"/> | <img src="screenshots/03_drawer_queue.jpg" width="210" alt="Queue Drawer"/> | <img src="screenshots/04_reader_tools.jpg" width="210" alt="Reader Tools"/> |
 
-| 5. أدوات القارئ واقتصاص الهوامش | 6. شريط التحديد المتعدد | 7. البحث الفوري داخل النص | 8. قائمة الانتظار (Queue Drawer) |
+| 5. حزمة أدوات الـ PDF | 6. محرر المستندات | 7. أداة إزالة الخلفية | 8. الإعدادات والتخصيص |
 |:---:|:---:|:---:|:---:|
-| <img src="assets/screenshots/05_reader_tools.png" width="210" alt="Reader Tools"/> | <img src="assets/screenshots/06_selection_mode.png" width="210" alt="Selection Mode"/> | <img src="assets/screenshots/07_search_in_text.png" width="210" alt="In-Text Search"/> | <img src="assets/screenshots/08_drawer_queue.png" width="210" alt="Queue Drawer"/> |
+| <img src="screenshots/05_pdf_tools.jpg" width="210" alt="PDF Tools"/> | <img src="screenshots/06_document_edit_tool.jpg" width="210" alt="Document Editor"/> | <img src="screenshots/07_remove_background_tool.jpg" width="210" alt="Remove Background Tool"/> | <img src="screenshots/08_settings.jpg" width="210" alt="Settings Screen"/> |
 
 </div>
 
